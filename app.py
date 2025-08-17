@@ -28,6 +28,8 @@ def _download_nltk_data():
         except LookupError:
             print(f"Downloading'{pkg_id}'...")
             nltk.download(pkg_id)
+            nltk.download('averaged_perceptron_tagger_eng')
+            nltk.download('punkt_tab')
             print(f"Finished downloading {pkg_id}",)
 
 
